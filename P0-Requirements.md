@@ -18,8 +18,6 @@ Please put thought into following SOLID principles. I will be looking for modula
 * (optional: order history can be sorted by earliest, latest, cheapest, most expensive)
 * (optional: get a suggested order for a customer based on his order history)
 * (optional: display some statistics based on order history)
-* (optional: deserialize data from disk) [optional]
-* (optional: serialize data to disk) [optional]
 
 ## design
 * use EF Core (either database-first approach or code-first approach)
