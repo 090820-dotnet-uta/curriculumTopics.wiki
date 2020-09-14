@@ -1,7 +1,7 @@
 # project 0: store application
 DUE September 22, 2020 Arlington .NET / Mark Moore
 
-You will be creating a "Store Application" for a store type of your choosing (i.e. a chain of grocery stores, a chain or jewelry stores, clothing, skateboards, etc). You will have a very basic console user interface that allows the user to log in, choose a store from a list of locations, view all the available products of that store, fill a cart with a user-chosen number of products, and then check out. The user will be able to view only their own past orders but a history of orders of any one specific location. You do not need to include an admin access. Assume any user can do/view these things. Upon log-out, the program will not quit but allow another user to log in. On the log-in page there will be the option to quit the program.
+You will be creating a "Store Application" for a store type of your choosing (i.e. a chain of grocery stores, a chain or jewelry stores, clothing, skateboards, etc). You will have a very basic console user interface that allows the user to log in, choose a store from a list of locations, view all the available products of that store, fill a cart with a user-chosen number of products, and then check out. The user will be able to view details of only their own past orders but will be able to view a history of orders of any one specific location. You do not need to include an admin access. Assume any user can do/view these things. Upon log-out, the program will not quit but allow another user to log in. On the log-in page there will be the option to quit the program.
 
 Please put thought into following SOLID principles. I will be looking for modularization of methods and creation of classes to handle logically related functionality. 
 
