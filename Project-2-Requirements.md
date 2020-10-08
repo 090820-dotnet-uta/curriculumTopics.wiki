@@ -1,5 +1,5 @@
-Project 2
-September 8, 2020 Arlington .NET / Mark Moore
+# Project 2
+## September 8, 2020 Arlington .NET / Mark Moore
 _**Angular single-page application**_
 
 # ASP.NET Core REST service
@@ -32,9 +32,11 @@ _**Angular single-page application**_
 # Scrum processes
 * * Project board to track user stories across team.
 * * Daily Team Standup
-* any other tech you want within reason
-* the data model (how many tables, what kind of complex relationship like N to N) must be at least as complicated as project 1.
-* the user interaction model (what are the user stories, what inputs/interactions can the user make) must be at least as complicated as project 1.
-* a project proposal
-* * MVP (minimum viable product)
-* * potential stretch goals, extra features
+
+# Design proposal includes:
+* MVP (minimum viable product)
+* potential stretch goals, extra features
+* the data model (how many tables, relationship complexity) must be at least as complicated as p1.
+* basic user interaction model
+* user stories (what inputs/interactions can the user make) 
+* must be at least as complex as project 1.
