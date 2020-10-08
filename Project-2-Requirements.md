@@ -1,6 +1,6 @@
 # Project 2
 ## September 8, 2020 Arlington .NET / Mark Moore
-_#Angular single-page application_
+#Angular single-page application
 
 # ASP.NET Core REST service
 * client-side validation
