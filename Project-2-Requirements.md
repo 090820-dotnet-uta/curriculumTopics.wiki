@@ -1,8 +1,9 @@
 # Project 2
 ## September 8, 2020 Arlington .NET / Mark Moore
+
 # Angular single-page application
 
-# ASP.NET Core REST service
+## ASP.NET Core REST service
 * client-side validation
 * error handling on requests to APIs
 * deployed to Azure App Service
@@ -15,11 +16,11 @@
 * (+5)implement hypermedia, or, implement an API Description Language, e.g. using Swashbuckle
 * (optional: implement a custom filter, health check, or middleware, e.g. exception-handling middleware)
 
-# Entity Framework Core
+## Entity Framework Core
 * DB should be on the cloud
 * all DB/network access should be async
 
-# Azure Pipelines
+## Azure Pipelines
 * CI pipelines
 * * Unit tests
 * * SonarCloud
@@ -29,11 +30,11 @@
 * must have some calls to an external API, or integration with some other service
 * (+5)authentication and authorization with Auth0 or Okta
 
-# Scrum processes
+## Scrum processes
 * * Project board to track user stories across team.
 * * Daily Team Standup
 
-# Design proposal includes:
+## Design proposal includes:
 * MVP (minimum viable product)
 * potential stretch goals, extra features
 * the data model (how many tables, relationship complexity) must be at least as complicated as p1.
