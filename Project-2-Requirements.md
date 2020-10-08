@@ -23,6 +23,7 @@
 
 ## Azure Pipelines
 * CI pipelines
+* Builds on PR-to-Main Trigger.
 * * Unit tests
 * * SonarCloud
 * * * Code coverage at least 50% for API, at least 50% for Angular app
